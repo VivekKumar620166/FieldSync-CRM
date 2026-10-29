@@ -1,0 +1,8 @@
+com.vivek.fieldsync.core.sync-pngs-0 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/generated/res/pngs/debug
+com.vivek.fieldsync.core.sync-updated_navigation_xml-1 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/generated/updated_navigation_xml/debug
+com.vivek.fieldsync.core.sync-mergeDebugResources-2 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.vivek.fieldsync.core.sync-mergeDebugResources-3 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.vivek.fieldsync.core.sync-debug-4 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/merged_res/debug/mergeDebugResources
+com.vivek.fieldsync.core.sync-debug-5 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/packaged_res/debug/packageDebugResources
+com.vivek.fieldsync.core.sync-debug-6 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/src/debug/res
+com.vivek.fieldsync.core.sync-main-7 /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/src/main/res

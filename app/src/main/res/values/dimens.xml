@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="radius_chip">8dp</dimen>
+    <dimen name="radius_card">14dp</dimen>
+    <dimen name="border_stroke">1dp</dimen>
+</resources>

@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml:2:13-83
+INJECTED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml:2:13-83
+	package
+		INJECTED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml
+	xmlns:android
+		ADDED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml:2:23-81
+uses-sdk
+INJECTED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml reason: use-sdk injection requested
+INJECTED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml
+INJECTED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml
+	android:targetSdkVersion
+		INJECTED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml
+	android:minSdkVersion
+		INJECTED from /Users/vivek/work/per/senior-developer/git_hub_project/domain-4-enterprise-saas/FieldSync-CRM/core/sync/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest3449370414910339091.xml

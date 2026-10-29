@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FieldSync CRM</string>
+    <string name="tagline_crm">Offline-First Pharma &amp; SaaS Outbox</string>
+    <string name="nav_visits_tab">Visits Outbox</string>
+    <string name="nav_health_tab">Sync Health</string>
+    <string name="field_client_label">Doctor / Client Name</string>
+    <string name="field_city_label">Territory / City</string>
+    <string name="field_summary_label">Visit Summary</string>
+    <string name="field_search_label">Search client, city or notes</string>
+    <string name="cta_queue_visit">Queue Offline Visit</string>
+    <string name="cta_force_sync">Trigger WorkManager Sync</string>
+    <string name="cta_toggle_fail_mode">Toggle Server Failure Mode</string>
+    <string name="outbox_empty">No field visits queued yet</string>
+    <string name="outbox_filtered_empty">No visits match the active filter</string>
+    <string name="mock_mode_failing">Mock API: Simulating 503 Retry</string>
+    <string name="mock_mode_healthy">Mock API: 200 OK Ready</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_synced">Synced</string>
+    <string name="filter_failed">Failed</string>
+    <string name="visit_client_city_format">%1$s (%2$s)</string>
+    <string name="visit_retry_badge_format">%1$s #%2$d</string>
+    <string name="health_section_sla">Outbox Sync Telemetry</string>
+    <string name="health_total_label">Total Queued</string>
+    <string name="health_pending_label">Pending / In Flight</string>
+    <string name="health_synced_label">Synced Visits</string>
+    <string name="health_failed_label">Failed (Needs Retry)</string>
+    <string name="health_success_rate_label">Delivery SLA</string>
+    <string name="health_retries_label">Cumulative Retries</string>
+    <string name="health_pct_format">%1$d%%</string>
+    <string name="cta_retry_failed">Re-queue Failed Visits</string>
+    <string name="cta_purge_synced">Purge Synced History</string>
+    <string name="cta_export_csv">Generate Audit CSV</string>
+    <string name="health_audit_preview_title">SHA-256 Outbox Audit CSV</string>
+    <string name="health_status_requeued_format">Re-queued %1$d failed visits</string>
+    <string name="health_status_purged_format">Purged %1$d synced records</string>
+    <string name="csv_header_line">id,client_name,clinic_city,sync_state,retry_count,sha256_prefix</string>
+</resources>
