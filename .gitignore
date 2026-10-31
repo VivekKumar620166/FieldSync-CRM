@@ -11,3 +11,5 @@
 *.jks
 *.keystore
 .env
+
+.kotlin/
