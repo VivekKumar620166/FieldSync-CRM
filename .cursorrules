@@ -1,6 +1,0 @@
-# FieldSync-CRM Project Guidelines
-
-- Keep `:core:model` 100% pure JVM Kotlin (zero Android dependencies).
-- Keep all retry/outbox transitions persisted in Room DB via `:core:sync` + WorkManager.
-- Encrypt local auth session/device tokens using AndroidKeyStore AES-256-GCM.
-- Keep Chucker active only in debug (`library-no-op` in release) and strip debug logs via ProGuard/R8.
